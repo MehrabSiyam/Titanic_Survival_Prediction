@@ -57,4 +57,4 @@ titanic-survival-prediction/
 
 ## About
 
-Built as a portfolio project while learning data science, following a structured roadmap toward Werkstudent (student worker) data roles in Germany.
+Built as a portfolio project while learning data science, following a structured roadmap toward Werkstudent roles in Germany.
