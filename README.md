@@ -28,8 +28,8 @@ The model achieves **~81% accuracy** on the held-out test set. Sex and passenger
 
 1. Clone this repo:
    ```
-   git clone https://github.com/YOUR-USERNAME/titanic-survival-prediction.git
-   cd titanic-survival-prediction
+   git clone https://github.com/MehrabSiyam/Titanic_Survival_Prediction.git
+   cd Titanic_Survival_Prediction
    ```
 2. Install dependencies:
    ```
@@ -40,7 +40,7 @@ The model achieves **~81% accuracy** on the held-out test set. Sex and passenger
 ## Project Structure
 
 ```
-titanic-survival-prediction/
+Titanic_Survival_Prediction/
 ├── notebooks/
 │   └── titanic_survival_prediction.ipynb   # Main analysis notebook
 ├── requirements.txt
